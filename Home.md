@@ -31,21 +31,21 @@ Download the plugin and put it then in your plugin folder. Reload your server an
 
 # Config.yml
 
-`sanction:
-  enable: true
-  warning: 3
-  color-warning:
-  - '&e'
-  - '&c'
-  - '&4'
-  time-mute: 20
-prevent:
-  abbreviations: true
-  insults: true
-  uppercases:
-    enable: true
-    pourcentage-max: 25
-warned: {}
-abbreviations-list:
-- tlm/tous
-insults-list: {}`
+``sanction:`
+  `enable: true`
+  `warning: 3`
+  `color-warning:`
+  `- '&e'`
+  `- '&c'`
+  `- '&4'`
+  `time-mute: 20`
+`prevent:`
+  `abbreviations: true`
+  `insults: true`
+  `uppercases:`
+    `enable: true`
+    `pourcentage-max: 25`
+`warned: {}`
+`abbreviations-list:`
+`- tlm/tous`
+`insults-list: {}``
