@@ -51,7 +51,7 @@ abbreviations-list:
 - tlm/tous
 insults-list: {}
 ```
-* **warning** : is the number of alert that resserve a player before muted.
+* **warning** : is the number of alert that received a player before muted.
 * **color-warning** : is the color code will be display. ex: 1 = &e ; 3 = &4 etc...
 * **time-mute** : is in minuts
 * **warned** : is the list of players warned, if the number is 4, the player is already muted.
