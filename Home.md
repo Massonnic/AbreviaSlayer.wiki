@@ -31,7 +31,7 @@ Download the plugin and put it then in your plugin folder. Reload your server an
 
 # Config.yml
 
-`
+``
 sanction:
   enable: true
   warning: 3
@@ -50,4 +50,4 @@ warned: {}
 abbreviations-list:
 - tlm/tous
 insults-list: {}
-`
+``
