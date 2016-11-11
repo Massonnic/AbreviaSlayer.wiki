@@ -4,7 +4,7 @@ AbreviaSlayer is a plugin to prevent and replace abbreviations and insults. It's
 
 # Require
 
-This plugin uses EssentialsX for mute the players (when sanctions are activated).
+[EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)
 
 # How to Use
 
@@ -31,19 +31,15 @@ Download the plugin and put it then in your plugin folder. Reload your server an
 
 # Config.yml
 
-`sanction:
+`
+sanction:
   enable: true
   warning: 3
   color-warning:
   - '&e'
   - '&c'
   - '&4'
-***
-color of each warning
-  time-mute: 20          
-***
-The time is in minuts
-
+  time-mute: 20
 prevent:
   abbreviations: true
   insults: true
@@ -52,8 +48,6 @@ prevent:
     pourcentage-max: 25
 warned: {}
 abbreviations-list:
-- tlm/tous               
-***
-before/after
-
-insults-list: {}`
+- tlm/tous
+insults-list: {}
+`
