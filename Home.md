@@ -31,7 +31,7 @@ Download the plugin and put it then in your plugin folder. Reload your server an
 
 # Config.yml
 
-sanction:
+`sanction:
   enable: true
   warning: 3
   color-warning:
@@ -48,4 +48,4 @@ prevent:
 warned: {}
 abbreviations-list:
 - tlm/tous
-insults-list: {}
+insults-list: {}`
