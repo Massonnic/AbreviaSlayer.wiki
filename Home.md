@@ -18,7 +18,7 @@ Download the plugin and put it then in your plugin folder. Reload your server an
   * /as sanction `<true | false>` -> enable or disable sanctions   
   * /as add `<word> <replaceby> <abbreviations | insults>` -> Add a word to the selected list
 
-_if your <replaceby> is in 2 words or more, just separete them with a "_". _
+if your <replaceby> is in 2 words or more, just separete them with a "_". ex : `/as add gg good_game abbreviations`
   * /as rem `<word>` -> Remove the word from the selected list 
 
 # Permissions
