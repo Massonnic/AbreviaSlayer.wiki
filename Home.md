@@ -17,6 +17,7 @@ Download the plugin and put it then in your plugin folder. Reload your server an
   * /as prevent <insults | abbreviations | uppercases> <true | false> -> enable or disable replacement for the selected list
   * /as sanction <true | false> -> enable or disable sanctions   
   * /as add <word> <replaceby> <abbreviations | insults> -> Add a word to the selected list
+
 //if your <replaceby> is in 2 words or more, just separete them with a "_". 
   * /as rem <word> -> Remove the word from the selected list 
 
