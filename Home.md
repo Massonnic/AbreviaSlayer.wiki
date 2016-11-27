@@ -49,8 +49,10 @@ prevent:
     pourcentage-max: 25
 warned: {}
 abbreviations-list:
-- tlm/tous
-insults-list: {}
+- u/you
+- tlm/tous le monde
+insults-list:
+- fuck/pants
 ```
 * **warning** : is the number of alert that received a player before muted.
 * **color-warning** : is the color code will be display. ex: 1 = &e ; 3 = &4 etc... If the number of warning exceeds this list, it will always post the last color.
