@@ -53,8 +53,8 @@ abbreviations-list:
 insults-list: {}
 ```
 * **warning** : is the number of alert that received a player before muted.
-* **color-warning** : is the color code will be display. ex: 1 = &e ; 3 = &4 etc...
+* **color-warning** : is the color code will be display. ex: 1 = &e ; 3 = &4 etc... If the number of warning exceeds this list, it will always post the last color.
 * **time-mute** : is in minuts
-* **warned** : is the list of players warned, if the number is 4, the player is already muted.
+* **warned** : is the list of players warned, if the number is more than warning number, the player is already muted.
 * **abbreviations-list** : You can write directly in the config, if you want more than one word, you can write 
 any spaces you want. For the example : - tlm/tous le monde
