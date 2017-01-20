@@ -59,4 +59,4 @@ insults-list:
 * **time-mute** : is in minuts
 * **warned** : is the list of players warned, if the number is more than warning number, the player is already muted.
 * **abbreviations-list** : You can write directly in the config, if you want more than one word, you can write 
-any spaces you want. For the example : - tlm/tous le monde
+any spaces you want. For the example : - tlm/tous le monde.
