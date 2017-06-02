@@ -8,7 +8,7 @@ AbreviaSlayer is a plugin to prevent and replace abbreviations and insults. It's
 
 # How to Use
 
-Download the plugin and put it then in your plugin folder. Reload your server and make sure you have the permission to execute the command /abreviaslayer (alias : /as). Good !, now you can read the help and execute the commands. Example : /as add thx thanks abbreviations -> it puts the words enter to the abbreviations list and will replace now the word thx to thanks
+Download the plugin and put it then in your plugin folder. Reload your server and make sure you have the permission to execute the command /abreviaslayer (alias : /as). Good !, now you can read the help and execute the commands. Example : /as add thx thanks abbreviations -> it puts the words enter to the abbreviations list and will replace now the word thx to thanks.
 
 # Commands
 
