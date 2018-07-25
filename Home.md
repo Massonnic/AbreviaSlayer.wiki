@@ -4,7 +4,8 @@ AbreviaSlayer is a plugin to prevent and replace abbreviations and insults. It's
 
 # Require
 
-[EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)\n
+[EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)
+
 You can configure an other command to execute when sanction are activated.
 Notice that you will have to change the broadcast message to your satisfaction.
 
