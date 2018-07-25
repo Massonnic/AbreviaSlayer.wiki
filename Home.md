@@ -5,6 +5,8 @@ AbreviaSlayer is a plugin to prevent and replace abbreviations and insults. It's
 # Require
 
 [EssentialsX](https://www.spigotmc.org/resources/essentialsx.9089/)
+You can configure an other command to execute when sanction are activated.
+Notice that you will have to change the broadcast message to your satisfaction.
 
 # How to Use
 
@@ -13,21 +15,23 @@ Download the plugin and put it then in your plugin folder. Reload your server an
 # Commands
 
   * /as -> Show the help
-  * /as reload -> Reload the plugin (really.. ?)
   * /as prevent `<insults | abbreviations | uppercases> <true | false>` -> enable or disable replacement for the selected list
   * /as sanction `<true | false>` -> enable or disable sanctions   
   * /as add `<word> <replaceby> <abbreviations | insults>` -> Add a word to the selected list
 
 if your <replaceby> is in 2 words or more, just separete them with a "_". ex : `/as add gg good_game abbreviations`
   * /as rem `<word>` -> Remove the word from the selected list 
+  * /as warns `[player]` -> Show the list of the warned players or a particular player.
 
 # Permissions
 
   * abreviaslayer.* : All access
   * abreviaslayer.admin : Enable or Disable the prevent
-  * abreviaslayer.sanction.bypass : Bypass the sanctions
+  * abreviaslayer.bypass : Bypass the sanctions
   * abreviaslayer.add : Add a word to the list
   * abreviaslayer.rem : Remove a word to the list
+  * abreviaslayer.warns : Show the list of the warned players
+  * abreviaslayer.help : Show the help
 
 
 # Config.yml
@@ -35,28 +39,32 @@ if your <replaceby> is in 2 words or more, just separete them with a "_". ex : `
 ```
 sanction:
   enable: true
+  hidden: false
   warning: 3
   color-warning:
   - '&e'
   - '&c'
   - '&4'
-  time-mute: 20
+  time-mute: 900
+  custom-command:
+    enable: false
+    syntax: "[command] %v 100000s because you are ..."
 prevent:
   abbreviations: true
   insults: true
   uppercases:
     enable: true
     pourcentage-max: 25
-warned: {}
-abbreviations-list:
-- u/you
-- tlm/tous le monde
-insults-list:
-- fuck/pants
 ```
 * **warning** : is the number of alert that received a player before muted.
 * **color-warning** : is the color code will be display. ex: 1 = &e ; 3 = &4 etc... If the number of warning exceeds this list, it will always post the last color.
-* **time-mute** : is in minuts
-* **warned** : is the list of players warned, if the number is more than warning number, the player is already muted.
-* **abbreviations-list** : You can write directly in the config, if you want more than one word, you can write 
-any spaces you want. For the example : - tlm/tous le monde.
+* **time-mute** : is in seconds
+
+# Lists
+* **list** : You can write directly in the abbreviations.yml or insults.yml in lists folder, if you want more than one word, you can write any spaces you want. For the example : 
+```
+abbreviations:
+  - bvn/Bienvenue
+  - u/you
+  - r/are
+```
